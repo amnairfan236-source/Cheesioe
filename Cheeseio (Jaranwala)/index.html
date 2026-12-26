@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cheeseio Jaranwala | Artisanal Pizza, Burgers &amp; Late-Night Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-group">
+        <span><i class="fa-solid fa-location-dot"></i> Water Works Road, Jaranwala</span>
+        <span class="dot">•</span>
+        <span><i class="fa-solid fa-clock"></i> Open Daily: 2:00 PM – 1:00 AM</span>
+      </div>
+      <div class="utility-group">
+        <span class="demo-pill">CLIENT PREVIEW • EDITABLE RATES</span>
+        <a href="tel:03034031111"><i class="fa-solid fa-phone"></i> 0303 4031111</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">
+        <span class="brand-badge"><i class="fa-solid fa-pizza-slice"></i></span>
+        <span>
+          <strong>CHEESEIO</strong>
+          <small>JARANWALA</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#studio">Build Box</a>
+        <a href="#menu">Menu</a>
+        <a href="#craft">Kitchen</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="bag-trigger" id="openBagBtn">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span>Order Bag</span>
+          <b id="bagCount">0</b>
+        </button>
+        <button type="button" class="burger-btn" id="burgerBtn" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Editorial Hero + Asymmetric Feature Rail -->
+  <section class="hero" id="home">
+    <div class="container hero-layout">
+      <div class="hero-copy">
+        <span class="kicker"><i class="fa-solid fa-sparkles"></i> Zero-Commission WhatsApp Ordering Demo</span>
+        <h1>Stone-baked crusts &amp; late-night cravings, <em>done right.</em></h1>
+        <p>
+          A bespoke ordering concept for Cheeseio on Water Works Road — clear combo tiers, live size pricing, custom crust notes, and instant WhatsApp receipts.
+        </p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary">Explore Full Menu <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#studio" class="btn btn-outline">Build Custom Box</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div>
+            <strong>3.9★</strong>
+            <span>Maps (292)</span>
+          </div>
+          <div>
+            <strong>0%</strong>
+            <span>App Commission</span>
+          </div>
+          <div>
+            <strong>1:00 AM</strong>
+            <span>Night Dispatch</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="hero-main-img">
+          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85" alt="Wood-fired Margherita and cheese pull" />
+          <figcaption>
+            <div>
+              <small>SIGNATURE PREVIEW</small>
+              <strong>Cheeseio Double Melt (Large)</strong>
+            </div>
+            <button type="button" class="mini-add" onclick="quickAdd('Cheeseio Double Melt (Large)', 1590)">Rs. 1,590 +</button>
+          </figcaption>
+        </figure>
+
+        <div class="hero-side-stack">
+          <article class="side-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Crispy Zinger Burger" />
+            <div>
+              <strong>Crunch Zinger</strong>
+              <span>Rs. 450</span>
+            </div>
+          </article>
+          <article class="side-card dark-basil">
+            <i class="fa-solid fa-motorcycle"></i>
+            <div>
+              <strong>Direct Rider Flow</strong>
+              <span>Area + pin in 1 tap</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Interactive Box / Deal Builder (Unique Section) -->
+  <section class="studio-section" id="studio">
+    <div class="container studio-grid">
+      <div class="studio-intro">
+        <span class="kicker">INTERACTIVE BUILDER</span>
+        <h2>Custom Party Box Studio</h2>
+        <p>
+          Clients love seeing an interactive upsell module. Pick a base box, spice level, and drink tier — price updates live before sending to WhatsApp.
+        </p>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-check"></i> Reduces back-and-forth voice notes</li>
+          <li><i class="fa-solid fa-check"></i> Great for hostel &amp; family orders</li>
+          <li><i class="fa-solid fa-check"></i> Editable prices before handoff</li>
+        </ul>
+      </div>
+
+      <div class="studio-panel">
+        <div class="studio-step">
+          <label>1. Base Box</label>
+          <div class="option-chips" id="baseChips">
+            <button type="button" class="chip active" data-price="1650" data-label="2 Medium Pizzas">2 Medium Pizzas (1650)</button>
+            <button type="button" class="chip" data-price="2690" data-label="2 Large Pizzas + Wings">2 Large + Wings (2690)</button>
+            <button type="button" class="chip" data-price="1990" data-label="4 Zingers + Fries Box">4 Zingers + Fries (1990)</button>
+          </div>
+        </div>
+
+        <div class="studio-step">
+          <label>2. Spice &amp; Dip</label>
+          <div class="option-chips" id="spiceChips">
+            <button type="button" class="chip active" data-price="0" data-label="Classic Mild">Classic Mild</button>
+            <button type="button" class="chip" data-price="120" data-label="Jalapeno Garlic Dip">Jalapeno Dip (+120)</button>
+            <button type="button" class="chip" data-price="180" data-label="Fiery Peri Peri + Ranch">Peri Peri Set (+180)</button>
+          </div>
+        </div>
+
+        <div class="studio-step">
+          <label>3. Drinks</label>
+          <div class="option-chips" id="drinkChips">
+            <button type="button" class="chip active" data-price="220" data-label="1.5L Drink">1.5L Drink (+220)</button>
+            <button type="button" class="chip" data-price="360" data-label="2x 1.5L Drinks">2x 1.5L (+360)</button>
+          </div>
+        </div>
+
+        <div class="studio-footer">
+          <div>
+            <small>Estimated Box Total</small>
+            <strong id="studioTotal">Rs. 1,990</strong>
+          </div>
+          <button type="button" class="btn btn-primary" id="addStudioBoxBtn">
+            Add Box to Bag <i class="fa-solid fa-plus"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Filterable Menu Catalog (Distinct Photos Per Card) -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">MENU ARCHITECTURE</span>
+        <h2>Signature Menu Preview</h2>
+        <p>Each item uses its own photography and live size switching.</p>
+      </div>
+
+      <div class="menu-controls">
+        <div class="tabs" id="menuTabs">
+          <button type="button" class="tab active" data-cat="all">All Items</button>
+          <button type="button" class="tab" data-cat="pizza">Pizzas</button>
+          <button type="button" class="tab" data-cat="burgers">Burgers</button>
+          <button type="button" class="tab" data-cat="sides">Sides &amp; Pasta</button>
+        </div>
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="menuSearch" placeholder="Search flavor..." />
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- 4. Kitchen Craft & Order Flow -->
+  <section class="craft-section" id="craft">
+    <div class="container">
+      <div class="section-head light">
+        <span class="kicker gold-text">HOW IT WORKS</span>
+        <h2>From WhatsApp Tap to Table</h2>
+      </div>
+      <div class="craft-grid">
+        <div class="craft-card">
+          <span>01</span>
+          <i class="fa-solid fa-sliders"></i>
+          <h3>Pick Size &amp; Crust</h3>
+          <p>Customers choose Small, Medium, or Large and add garlic/spice notes without calling.</p>
+        </div>
+        <div class="craft-card">
+          <span>02</span>
+          <i class="fa-brands fa-whatsapp"></i>
+          <h3>Formatted Receipt</h3>
+          <p>Order summary opens on 0303 4031111 with item counts, mode, and Jaranwala street pin.</p>
+        </div>
+        <div class="craft-card">
+          <span>03</span>
+          <i class="fa-solid fa-fire-burner"></i>
+          <h3>Kitchen Prep &amp; Dispatch</h3>
+          <p>Fast confirmation for dine-in tables, takeaway pickups, or Water Works Road riders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Local Reviews & Reputation Cards -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">PUBLIC SENTIMENT</span>
+        <h2>Customer Feedback Snapshot</h2>
+        <p>Transparently framing mixed directory ratings with clearer menu &amp; support UX.</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="rev-card">
+          <div class="rev-top"><strong>Maps Rating</strong><span>3.9 / 5</span></div>
+          <p>"Handy late-night option on Water Works Road when groups want quick pizza &amp; burger runs."</p>
+          <small>292 public reviews</small>
+        </article>
+        <article class="rev-card">
+          <div class="rev-top"><strong>Directory Note</strong><span>2.2 / 5</span></div>
+          <p>"Some listings mention uneven service — upfront combos and itemized receipts help set expectations."</p>
+          <small>Aggregator benchmark</small>
+        </article>
+        <article class="rev-card featured-rev">
+          <div class="rev-top"><strong>UX Opportunity</strong><span>High Impact</span></div>
+          <p>"Pinned WhatsApp menu + live deal cards convert Instagram reels into repeat direct orders."</p>
+          <small>Portfolio case study note</small>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FAQ Accordion + Visit Map -->
+  <section class="faq-visit-section" id="faq">
+    <div class="container faq-visit-grid">
+      <div class="faq-col">
+        <span class="kicker">QUICK ANSWERS</span>
+        <h2>Common Questions</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>Are these Cheeseio Jaranwala prices final?</summary>
+            <p>No — these are sample prototype rates. Confirm current menu sheets with 0303 4031111 before going live.</p>
+          </details>
+          <details>
+            <summary>Do customers need to create an account?</summary>
+            <p>No login required. Items stay in the bag and send straight to WhatsApp.</p>
+          </details>
+          <details>
+            <summary>Can this support multiple branches later?</summary>
+            <p>Yes — branch selectors and rider zones can be added cleanly in JS or a small JSON config.</p>
+          </details>
+        </div>
+      </div>
+
+      <div class="map-col">
+        <div class="map-frame">
+          <iframe
+            title="Cheeseio Jaranwala Map"
+            src="https://www.google.com/maps?q=Water+Works+Road+Jaranwala+Pakistan&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="map-caption">
+          <strong>Water Works Road, Jaranwala</strong>
+          <span>Mon–Sun • 2:00 PM – 1:00 AM</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Rich 4-Column Agency-Grade Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand light-brand">
+          <span class="brand-badge"><i class="fa-solid fa-pizza-slice"></i></span>
+          <span><strong>CHEESEIO</strong><small>JARANWALA</small></span>
+        </a>
+        <p>Editorial demo storefront built for direct WhatsApp ordering and mobile-first discovery.</p>
+      </div>
+
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#studio">Build Box</a></li>
+          <li><a href="#menu">Signature Menu</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Outlet Contact</h4>
+        <ul>
+          <li>Water Works Road, Jaranwala</li>
+          <li><a href="tel:03034031111">0303 4031111</a></li>
+          <li>2:00 PM – 1:00 AM Daily</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Deal Alerts</h4>
+        <p class="footer-note">Send a quick "DEALS" ping on WhatsApp for weekend specials.</p>
+        <a class="btn btn-wa-sm" target="_blank" rel="noopener"
+           href="https://wa.me/923034031111?text=Assalam-o-Alaikum%2C%20please%20share%20today%27s%20Cheeseio%20deals.">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp Alerts
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 Cheeseio Jaranwala Demo</span>
+      <span>Sample menu &amp; pricing for client review</span>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i> <span id="toastMsg">Added</span></div>
+
+  <!-- Order Bag Drawer -->
+  <div class="backdrop" id="backdrop"></div>
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head">
+      <div><strong>Order Bag</strong><small>Demo WhatsApp Checkout</small></div>
+      <button type="button" id="closeBagBtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer-body" id="bagList"></div>
+    <div class="drawer-foot">
+      <div class="modes" id="modes">
+        <button type="button" class="mode active" data-mode="Delivery">Delivery</button>
+        <button type="button" class="mode" data-mode="Pickup">Pickup</button>
+        <button type="button" class="mode" data-mode="Dine-In">Dine-In</button>
+      </div>
+      <input type="text" id="buyerName" placeholder="Your name" />
+      <input type="text" id="buyerArea" placeholder="Street / landmark in Jaranwala" />
+      <div class="total-row"><span>Total</span><strong id="bagTotal">Rs. 0</strong></div>
+      <button type="button" class="btn btn-wa" id="checkoutWaBtn"><i class="fa-brands fa-whatsapp"></i> Send on WhatsApp</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
